@@ -1,0 +1,36 @@
+:root {
+  --fill_1: #f5f5f5;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.27);
+  font-synthesis: none;
+  overflow: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+.sider {
+  height: 100vh;
+  overflow: auto;
+  position: sticky;
+  top: 0;
+  bottom: 0;
+}
+
+.content {
+  margin: 16px;
+  overflow: auto;
+  background: white;
+}
