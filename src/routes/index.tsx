@@ -1,5 +1,5 @@
-import Home from '../pages/home';
 import AiToken from '../pages/aitoken';
+import Encode from '../pages/encode';
 import { grayscale } from './imageProcess';
 
 export interface Action {
@@ -18,11 +18,6 @@ export interface R {
 }
 
 const root: { [key: string]: R } = {
-  main: {
-    title: '首页',
-    path: '/main',
-    element: <Home />,
-  },
   aitoken: {
     title: 'Token分析',
     path: '/aitoken',
@@ -34,10 +29,15 @@ const root: { [key: string]: R } = {
       },
     },
   },
-  iamgeProcess: {
+  imageProcess: {
     title: '图片处理',
     path: '/image',
     children: { grayscale },
+  },
+  encode: {
+    title: '编码解码',
+    path: '/encode',
+    element: <Encode />,
   },
 };
 export default root;

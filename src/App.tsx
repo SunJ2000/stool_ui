@@ -60,7 +60,7 @@ const AppContent = () => {
               <Route key={item.path} path={item.path} element={item.element} />
             ),
           )}
-          <Route path="*" element={<Navigate to="/main" replace />} />
+          <Route path="*" element={<Navigate to="/aitoken" replace />} />
         </Routes>
       </Content>
     </Layout>
